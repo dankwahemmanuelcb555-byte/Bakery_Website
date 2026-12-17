@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse products and send an order enquiry.">
+  <title>Sample Bakery | Products and Orders</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">SAMANTHA'S BAKERY SHOP</a>
+    <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    <nav id="main-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html" aria-current="page">Products and Orders</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h1>Our products</h1>
+      <div class="filters" role="group" aria-label="Filter products">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="bread" aria-pressed="false">Bread</button>
+        <button type="button" data-filter="pastry" aria-pressed="false">Pastries</button>
+        <button type="button" data-filter="cake" aria-pressed="false">Cakes</button>
+      </div>
+      <div class="grid">
+        <article class="card product" data-category="bread">
+          <img src="images/sandwich.png" alt="Illustration of a sliced white sandwich loaf" width="400" height="280">
+          <h3>Sandwich loaf</h3>
+          <p>Soft sliced bread for breakfast and lunch.</p>
+          <p class="price">Price: add yours</p>
+        </article>
+        <article class="card product" data-category="bread">
+          <img src="images/Roundloaf.png" alt="Illustration of a round crusty loaf with a patterned top" width="400" height="280">
+          <h3>Country round loaf</h3>
+          <p>Crusty outside and chewy inside.</p>
+          <p class="price">Price: add yours</p>
+        </article>
+        <article class="card product" data-category="pastry">
+          <img src="images/Croissant.png" alt="Illustration of a golden croissant" width="400" height="280">
+          <h3>Butter croissant</h3>
+          <p>Light, flaky layers.</p>
+          <p class="price">Price: add yours</p>
+        </article>
+        <article class="card product" data-category="pastry">
+          <img src="images/Meatpie.png" alt="Illustration of a meat pie with a crimped edge" width="400" height="280">
+          <h3>Meat pie</h3>
+          <p>A savoury filling in a crisp crust.</p>
+          <p class="price">Price: add yours</p>
+        </article>
+        <article class="card product" data-category="cake">
+          <img src="images/chocolate_cake.png" alt="Illustration of a layered chocolate cake with a cherry" width="400" height="280">
+          <h3>Chocolate cake</h3>
+          <p>Rich layers, made to order.</p>
+          <p class="price">Price: add yours</p>
+        </article>
+        <article class="card product" data-category="cake">
+          <img src="images/Cupcakes.png" alt="Illustration of three cupcakes with pink, cream and chocolate icing" width="400" height="280">
+          <h3>Cupcakes</h3>
+          <p>Ideal for parties and school events.</p>
+          <p class="price">Price: add yours</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="order">
+      <h2>Order enquiry</h2>
+      <p>All fields are required.</p>
+      <form id="order-form" novalidate>
+        <label for="name">Full name</label>
+        <input type="text" id="name" name="name" autocomplete="name" required aria-describedby="name-error">
+        <p class="error" id="name-error"></p>
+
+        <label for="email">Email address</label>
+        <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-error">
+        <p class="error" id="email-error"></p>
+
+        <label for="product">Product</label>
+        <select id="product" name="product" required aria-describedby="product-error">
+          <option value="">Choose a product</option>
+          <option>Sandwich loaf</option>
+          <option>Country round loaf</option>
+          <option>Butter croissant</option>
+          <option>Meat pie</option>
+          <option>Chocolate cake</option>
+          <option>Cupcakes</option>
+        </select>
+        <p class="error" id="product-error"></p>
+
+        <label for="message">Order details</label>
+        <textarea id="message" name="message" rows="5" required aria-describedby="message-error"></textarea>
+        <p class="error" id="message-error"></p>
+
+        <button type="submit" class="button">Check my enquiry</button>
+        <p id="form-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026, Author: Emmanuel Dankwah</p>
+  </footer>
+</body>
+</html>
+
+
+
+  
