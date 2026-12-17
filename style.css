@@ -99,3 +99,7 @@ footer { text-align: center; padding: 1.5rem 1rem; background: var(--brown); col
     transform: scale(1.05);
   }
 }
+.product img {
+  aspect-ratio: 10 / 7;
+  object-fit: cover;
+}
